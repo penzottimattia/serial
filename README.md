@@ -1,9 +1,10 @@
-> <mark>### 📌 In this fork (`ros2`)</mark>
->
-> **Useful for:** building and installing `serial` inside a **ROS 2 colcon workspace** (ament build) instead of plain CMake.
->
-> **Problems solved:**
-> - Ported `CMakeLists.txt` and `package.xml` to **ament** so the package compiles and installs correctly as a ROS 2 package (library + headers), with the tests adapted to the new build system.
+<mark>
+**📌 In this fork** — branch `ros2`<br>
+**Useful for:** building and installing `serial` inside a **ROS 2 colcon workspace** (ament build) instead of plain CMake.<br>
+**Problems solved:**<br>
+• Ported `CMakeLists.txt` and `package.xml` to **ament** so the package compiles and installs correctly as a ROS 2 package (library + headers), with the tests adapted to the new build system
+</mark>
+
 
 # Serial Communication Library
 
